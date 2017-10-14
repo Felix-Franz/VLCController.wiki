@@ -1,19 +1,41 @@
+# Installation of release 2.x
+
+## Installation
+
+1. Install Java 8 or later
+	1. Windows: Use the Installer from the [offical Java website](http://java.com)
+	1. Linux: ```bash sudo apt-get install openjdk-8-jre ```
+1. Download the [latest 2.x version of VLCController](../releases/latest)
+1. Extract downloaded zip file
+
+## First Run
+
+1. Use one of the start files to start the application
+	1. Windows: start.bat
+	1. Linux: start.sh
+1. After a short time VLCController is started and you can visit the web page locally via [127.0.0.1:8080](http://127.0.0.1:8080) in any browser (if you didn't change the config file).
+
+## Stop Application
+
+1. Use Ctrl+C in the command window
+
+
+***
+
 # Installation of release 1.x
 
 ## basic usage
 
 1. Install Java 8 or later
-  1. Windows: Use the Installer from the [offical Java website](http://java.com)
-  1. Linux: ```bash sudo apt-get install openjdk-8-jre ```
-1. Download the [latest 1.x Version of VLCController](../tree/1.2.4)
+	1. Windows: Use the Installer from the [offical Java website](http://java.com)
+	1. Linux: ```bash sudo apt-get install openjdk-8-jre ```
+1. Download the [latest 1.x Version of VLCController](../releases/1.2.4)
 1. Extract it
 1. run VLC media player
 1. change config of VLC media player as shown in the docs folder of your extracted file with HostIP: 127.0.0.1
 1. start the software
 1. test the software on the command line
 1. start 127.0.0.1:8080 in a browser
-
----
 
 ## advanced usage
 

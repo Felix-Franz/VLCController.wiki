@@ -14,4 +14,4 @@ Every instance of VLC that should be added to the vlccontroller need to be confi
 	* > These settings must also been set to the [configuration of VLCController](Config:-VLC).
 1. Hit the save button
 1. Restart VLC Mediaplayer
-1. Dont forget to add this device in the [configuration of VLCController](Config:-VLC)
+1. > Don't forget to add this device in the [configuration of VLCController](Config:-VLC)

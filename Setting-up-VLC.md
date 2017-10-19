@@ -11,7 +11,7 @@ Every instance of VLC that should be added to the vlccontroller need to be confi
 	* Host: Network-IP of the device ([what's my ip?](http://ipecho.net/localip.html))
 	* Port: You can use the default port
 	* Password: Choose one but remember, everyone on your network having this password is able to control VLC!
-	* > These settings must also been set to the [configuration of VLCController](Config:-VLC).
+	* > These settings must also been set to the [configuration of VLCController](./Config:-VLC).
 1. Hit the save button
 1. Restart VLC Mediaplayer
-1. > Don't forget to add this device in the [configuration of VLCController](Config:-VLC)
+1. > Don't forget to add this device in the [configuration of VLCController](./Config:-VLC)

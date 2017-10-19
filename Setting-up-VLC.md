@@ -18,6 +18,6 @@ Every instance of VLC that should be added to the vlccontroller need to be confi
 	1. Disable all _On Screen Display_ Settings
 		* Disable _Enable On Screen Display_
 		* Disable _Show media title on video start_
-1. Hit the save button
+1. Hit the _save_ button
 1. Restart VLC Mediaplayer
 1. > Don't forget to add this device in the [configuration of VLCController](./Config:-VLC)

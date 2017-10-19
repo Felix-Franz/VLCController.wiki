@@ -8,6 +8,12 @@
 1. Download the [latest 2.x version of VLCController](../releases/latest)
 1. Extract downloaded zip file
 
+# Configuration
+
+1. [Set up your VLC instances](Setting-up-VLC)
+1. [Add VLC Instances to VLCController configuration](Config:-VLC)
+1. [change VLCController Settings](Config:-Settings)
+
 ## First Run
 
 1. Open your VLCController Installation Folder

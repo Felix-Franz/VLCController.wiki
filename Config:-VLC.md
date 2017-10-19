@@ -1,7 +1,7 @@
 This file provides the configuration for the vlc instances (e.g. vlc ip).
 A default version of this file is created during the [installation](Installation), this file is configured to connect to a local instance of vlc. If you want to add more instances you have to change this file.
 
-> You have to [configure every VLC instance](\\ToDo), to make it possible for vlccontroller to connect to VLC.
+> You have to [configure every VLC instance](Setting-up-VLC), to make it possible for vlccontroller to connect to VLC.
 
 ## Location
 
@@ -35,4 +35,4 @@ Just look at following example to understand this file format, for more informat
 * name: Internal name of the vlc instance (no whitespaces allowed)
 * host: IP Address or Host Name
 * port: Port of the VLC Instance (default: 4212)
-* password: Your [configured password](//ToDo)
+* password: Your [configured password](Setting-up-VLC)

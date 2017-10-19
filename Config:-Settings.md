@@ -3,7 +3,7 @@ A default version of this file is created during the [installation](Installation
 
 ## Location
 
-The settings.json can be found in following directory `{vlccontrollerDirectory}/conf/settings.json`
+The settings.json can be found in following directory: `{vlccontrollerDirectory}/conf/settings.json`
 
 
 ## General structure

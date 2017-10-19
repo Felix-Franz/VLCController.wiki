@@ -5,7 +5,7 @@
 1. Install Java 8 or later
 	1. Windows: Use the Installer from the [offical Java website](http://java.com)
 	1. Linux: ```bash sudo apt-get install openjdk-8-jre ```
-1. Download the [latest 2.x version of VLCController](../releases/latest)
+1. Download the [latest 2.x version of VLCController](../releases)
 1. Extract downloaded zip file
 
 ## Configuration

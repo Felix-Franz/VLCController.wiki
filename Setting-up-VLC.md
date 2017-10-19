@@ -12,6 +12,12 @@ Every instance of VLC that should be added to the vlccontroller need to be confi
 	* Port: You can use the default port
 	* Password: Choose one but remember, everyone on your network having this password is able to control VLC!
 	* > These settings must also been set to the [configuration of VLCController](./Config:-VLC).
+1. optional: Hide file name (displayed at the starting of a video) & control notifications on playback screen
+	1. Tick _ShowSettings_ → _Simple_ in the bottom left corner
+	1. In the left side bar go to _Subtitles & OSD_ → _Main interfaces_
+	1. Disable all _On Screen Display_ Settings
+		* Disable _Enable On Screen Display_
+		* Disable _Show media title on video start_
 1. Hit the save button
 1. Restart VLC Mediaplayer
 1. > Don't forget to add this device in the [configuration of VLCController](./Config:-VLC)

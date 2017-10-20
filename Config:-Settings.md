@@ -39,3 +39,6 @@ Just look at following example to understand this file format, for more informat
 * maxVLCConnectionThreads: theats used to run commands simultanious on vlc media player
 	* default: 10
 	* possible values: every positive number larger than 0
+* shutdownTime: time (in seconds) the program window stays is opened after pressing Ctrl+C
+	* default: 30
+	* possible values: every positive number larger or equal 0

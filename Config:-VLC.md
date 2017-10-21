@@ -32,7 +32,7 @@ Just look at following example to understand this file format, for more informat
 ```
 
 ## Possible setting entries
-* name: Internal name of the vlc instance (no whitespaces allowed)
+* name: Internal name of the vlc instance (unique, no whitespaces allowed)
 * host: IP Address or Host Name
 * port: Port of the VLC Instance (default: 4212)
 * password: Your [configured password](Setting-up-VLC)

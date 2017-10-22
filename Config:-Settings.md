@@ -36,6 +36,9 @@ Just look at following example to understand this file format, for more informat
 * port: Web-Port you can access the web interface & api
 	* default: 8080
 	* possible values: every number from 1-65535
+* connectorTimeout: Timeout (in ms) for Connectors to connect to player instances
+	* default: 1000
+	* possible values: every positive number larger than 0
 * maxVLCConnectionThreads: theats used to run commands simultanious on vlc media player
 	* default: 10
 	* possible values: every positive number larger than 0

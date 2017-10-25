@@ -39,6 +39,9 @@ Just look at following example to understand this file format, for more informat
 * connectorTimeout: Timeout (in ms) for Connectors to connect to player instances
 	* default: 1000
 	* possible values: every positive number larger than 0
+* openBrowserOnStart: Opens the browser with the local ip after server was started
+	* default: true
+	* possible values: true, false
 * maxVLCConnectionThreads: theats used to run commands simultanious on vlc media player
 	* default: 10
 	* possible values: every positive number larger than 0

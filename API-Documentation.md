@@ -1,3 +1,7 @@
+On this wiki page all api commands are described.
+
+The commands are used to connect to the api running on the local system, change the `127.0.0.1` to you api IP, if it is on a remote system.
+
 ## Table of Contents
 
 1. [Dispatcher Service](#dispatcher-service)
@@ -17,29 +21,77 @@
 ***
 
 
-### Dispatcher Service
+### Dispatcher 
 
+This is the star point of the api.
+You only get header links to other api endpoints here.
+
+__Command__: `GET http://127.0.0.1:8080/api`
 
 ***
 
 
 ### Controller Service
 
+Lists header links to all controller commands.
+
+__Command__: `GET http://127.0.0.1:8080/api/control`
+
+
 #### play
+
+Starts playing on all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/play`
+
 
 #### pause
 
+Pauses all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/pause`
+
+
 #### stop
+
+Stops playing on all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/stop`
+
 
 #### backward
 
+Plays previous title on all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/backward`
+
+
 #### shuffle
+
+Toggles shuffle on all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/shuffle`
+
 
 #### fullscreen
 
+Toggles full screen on all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/fullscreen`
+
+
 #### repeat
 
+Toggles repeat on all player instances
+
+__Command__: `POST http://127.0.0.1:8080/api/control/repeat`
+
+
 #### forward
+
+Plays next tile on all player instances
+
+__Command__: `POST http://127.0.0.1:8080/api/control/forward`
 
 
 ***
@@ -47,4 +99,18 @@
 
 ### Instances Service
 
+Outputs all infos about all player instances as JSON.
+
+__Command__: `GET http://127.0.0.1:8080/api/instances`
+
+__possible output__:
+```
+//ToDO
+```
+
+
 #### reconnect
+
+Reconnects all player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/reconnect`

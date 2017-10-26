@@ -10,3 +10,8 @@ VLCControler is a software that helps you to control multiple instances of [VLC 
 # Installation
 
 Visit the [Installation page](Installation/)!
+
+
+# Developer
+
+If you want to know how to access the api visit [API Documentation](API-Documentation)!

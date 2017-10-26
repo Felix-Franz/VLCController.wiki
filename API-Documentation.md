@@ -105,7 +105,26 @@ __Command__: `GET http://127.0.0.1:8080/api/instances`
 
 __possible output__:
 ```
-//ToDO
+[
+    {
+        "host": "127.0.0.1",
+        "name": "local_device",
+        "port": 4212,
+        "responseTime": 0,
+        "state": "paused",
+        "title": "https://mp3l.jamendo.com/?trackid=1161920&format=mp31&from=app-3dce8b55",
+        "volume": 256
+    },
+    {
+        "host": "0.0.0.0",
+        "name": "fail_test",
+        "port": 0,
+        "responseTime": -1,
+        "state": "undefined",
+        "title": "no title",
+        "volume": -1
+    }
+]
 ```
 
 

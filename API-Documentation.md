@@ -16,6 +16,8 @@ The commands are used to connect to the api running on the local system, change 
 	1. [forward](#backward)
 1. [Instances Service](#instances-service)
 	1. [reconnect](#reconnect)
+1. [Server Service](#server-service)
+	1. [Hosts](#host)
 
 
 ***
@@ -133,3 +135,39 @@ __possible output__:
 Reconnects all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/instances/reconnect`
+
+
+***
+
+
+## Server Service
+
+Shows all endpoints with server information.
+
+__Command__: `GET http://127.0.0.1:8080/api/server`
+
+
+### Hosts
+
+Shows all host adresses of the server.
+The qr value is a link to a qr code with a link to this host address.
+
+__Command__: `GET http://127.0.0.1:8080/api/server/host`
+
+__possible output__:
+```
+[
+    {
+        "host": "http://1.2.3.4:8080",
+        "qr": "http://127.0.0.1:8080/api/server/host/0"
+    },
+    {
+        "host": "http://[abcd:0:0:0:0:abcd:abcd:abcd]:8080",
+        "qr": "http://127.0.0.1:8080/api/server/host/1"
+    }
+]
+```
+
+__Command__: `GET http://127.0.0.1:8080/api/server/host/0`
+
+__possible output__: QR code representation of host address 0

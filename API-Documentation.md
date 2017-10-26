@@ -17,7 +17,7 @@ The commands are used to connect to the api running on the local system, change 
 1. [Instances Service](#instances-service)
 	1. [reconnect](#reconnect)
 1. [Server Service](#server-service)
-	1. [Hosts](#host)
+	1. [Host](#host)
 
 
 ***
@@ -147,7 +147,7 @@ Shows all endpoints with server information.
 __Command__: `GET http://127.0.0.1:8080/api/server`
 
 
-### Hosts
+### Host
 
 Shows all host adresses of the server.
 The qr value is a link to a qr code with a link to this host address.

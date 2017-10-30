@@ -1,1 +1,1 @@
-[Home](wiki)
+__[Home](/Felix-Franz/VLCController/wiki)__

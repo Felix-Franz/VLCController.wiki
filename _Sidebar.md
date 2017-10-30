@@ -11,4 +11,4 @@
 
 	* **[API Documentation](/Felix-Franz/VLCController/wiki/API-Documentation)**
 
-	* [Technology](/Felix-Franz/VLCController/wiki/Technology)
+	* **[Technology](/Felix-Franz/VLCController/wiki/Technology)**

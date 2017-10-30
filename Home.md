@@ -14,4 +14,4 @@ Visit the [Installation page](Installation/)!
 
 # Developer
 
-If you want to know how to access the api visit [API Documentation](API-Documentation)!
+If you want to know how to access the api visit [API Documentation](API-Documentation) or [Technology page](Technology)!

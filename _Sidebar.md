@@ -1,4 +1,4 @@
-[Home](/Felix-Franz/VLCController/wiki)
+**[Home](/Felix-Franz/VLCController/wiki)**
 
 [API Documentation](/Felix-Franz/VLCController/wiki/API-Documentation)
 

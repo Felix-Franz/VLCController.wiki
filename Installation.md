@@ -20,8 +20,8 @@
 1. Use one of the start files to start the application
 	1. Windows: start.bat
 	1. Linux: start.sh
-1. After a short time VLCController is started and you can visit the web page locally via [127.0.0.1:8080](http://127.0.0.1:8080) in any browser (if you didn't change the config file).
-1. You can also access this webpage from any other device in the same network using the local IP ([what's my IP?](http://ipecho.net/localip.html)).
+1. After a short time VLCController is started and you can visit the web page locally via [127.0.0.1:8080](http://127.0.0.1:8080) in any browser (if you didn't change the config file). The browser should be opened automatically if you did not change the config.
+1. You can also access this webpage from any other device in the same network using the local IP ([what's my IP?](http://ipecho.net/localip.html)). Just go to _Connect the Server_ on the previous opened web page and scan the QR Code or use the displayed address.
 
 ## Stop Application
 

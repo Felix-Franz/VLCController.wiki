@@ -17,6 +17,7 @@ The commands are used to connect to the api running on the local system, change 
 	1. [forward](#backward)
 1. [Instances Service](#instances-service)
 	1. [reconnect](#reconnect)
+	1. [Special Instance Service](#special-instance-service)
 1. [Server Service](#server-service)
 	1. [Host](#host)
 
@@ -143,6 +144,30 @@ __possible output__:
 Reconnects all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/instances/reconnect`
+
+### Special Instance Service
+
+Outputs all infos about all player instances as JSON.
+
+__Command__: `GET http://127.0.0.1:8080/api/instances/<instanceName>`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+__possible output__ (for `GET http://127.0.0.1:8080/api/instances/local_device`):
+```
+[
+    {
+        "host": "127.0.0.1",
+        "name": "local_device",
+        "port": 4212,
+        "responseTime": 0,
+        "state": "paused",
+        "title": "https://mp3l.jamendo.com/?trackid=1161920&format=mp31&from=app-3dce8b55",
+        "volume": 256
+    }
+]
+```
 
 
 ***

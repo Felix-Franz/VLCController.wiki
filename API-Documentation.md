@@ -9,6 +9,7 @@ The commands are used to connect to the api running on the local system, change 
 	1. [play](#play)
 	1. [pause](#pause)
 	1. [stop](#stop)
+	1. [reset](#reset)
 	1. [backward](#backward)
 	1. [shuffle](#shuffle)
 	1. [fullscreen](#fullscreen)
@@ -59,6 +60,13 @@ __Command__: `POST http://127.0.0.1:8080/api/control/pause`
 Stops playing on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/stop`
+
+
+### reset
+
+Restarts current title.
+
+__Command__: `POST http://127.0.0.1:8080/api/control/reset`
 
 
 ### backward

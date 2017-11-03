@@ -30,7 +30,7 @@ The commands are used to connect to the api running on the local system, change 
 1. [Server Service](#server-service)
 	1. [Host](#host)
 
-
+***
 ***
 
 
@@ -41,6 +41,8 @@ You only get header links to other api endpoints here.
 
 __Command__: `GET http://127.0.0.1:8080/api`
 
+
+***
 ***
 
 
@@ -51,11 +53,17 @@ Lists header links to all controller commands.
 __Command__: `GET http://127.0.0.1:8080/api/control`
 
 
+***
+
+
 ### play
 
 Starts playing on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/play`
+
+
+***
 
 
 ### pause
@@ -65,11 +73,17 @@ Pauses all player instances.
 __Command__: `POST http://127.0.0.1:8080/api/control/pause`
 
 
+***
+
+
 ### stop
 
 Stops playing on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/stop`
+
+
+***
 
 
 ### reset
@@ -79,11 +93,17 @@ Restarts current title on all player instances.
 __Command__: `POST http://127.0.0.1:8080/api/control/reset`
 
 
+***
+
+
 ### backward
 
 Plays previous title on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/backward`
+
+
+***
 
 
 ### shuffle
@@ -93,11 +113,17 @@ Toggles shuffle on all player instances.
 __Command__: `POST http://127.0.0.1:8080/api/control/shuffle`
 
 
+***
+
+
 ### fullscreen
 
 Toggles full screen on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/fullscreen`
+
+
+***
 
 
 ### repeat
@@ -107,6 +133,9 @@ Toggles repeat on all player instances
 __Command__: `POST http://127.0.0.1:8080/api/control/repeat`
 
 
+***
+
+
 ### forward
 
 Plays next tile on all player instances
@@ -114,6 +143,7 @@ Plays next tile on all player instances
 __Command__: `POST http://127.0.0.1:8080/api/control/forward`
 
 
+***
 ***
 
 
@@ -148,11 +178,17 @@ __possible output__:
 ```
 
 
+***
+
+
 ### reconnect
 
 Reconnects all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/instances/reconnect`
+
+
+***
 
 
 ### Special Instance Service
@@ -180,6 +216,9 @@ __possible output__ (for `GET http://127.0.0.1:8080/api/instances/local_device`)
 ```
 
 
+***
+
+
 #### instance play
 
 Starts playing on a special player instances.
@@ -188,6 +227,9 @@ __Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/play`
 
 __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+***
 
 
 #### instance pause
@@ -200,6 +242,9 @@ __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
+***
+
+
 #### instance stop
 
 Stops playing on a special player instances.
@@ -208,6 +253,9 @@ __Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/stop`
 
 __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+***
 
 
 #### instance reset
@@ -220,6 +268,9 @@ __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
+***
+
+
 #### instance backward
 
 Plays previous title on a special player instances.
@@ -228,6 +279,9 @@ __Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/backward`
 
 __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+***
 
 
 #### instance shuffle
@@ -240,6 +294,9 @@ __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
+***
+
+
 #### instance fullscreen
 
 Toggles full screen on a special player instances.
@@ -250,6 +307,9 @@ __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
+***
+
+
 #### instance repeat
 
 Toggles repeat on a special player instances
@@ -258,6 +318,9 @@ __Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/repeat`
 
 __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+***
 
 
 #### instance forward
@@ -271,6 +334,7 @@ __Parameter__:
 
 
 ***
+***
 
 
 ## Server Service
@@ -278,6 +342,9 @@ __Parameter__:
 Shows all endpoints with server information.
 
 __Command__: `GET http://127.0.0.1:8080/api/server`
+
+
+***
 
 
 ### Host

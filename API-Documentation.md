@@ -18,6 +18,15 @@ The commands are used to connect to the api running on the local system, change 
 1. [Instances Service](#instances-service)
 	1. [reconnect](#reconnect)
 	1. [Special Instance Service](#special-instance-service)
+		1. [instance play](#instance-play)
+		1. [instance pause](#instance-pause)
+		1. [instance stop](#instance-stop)
+		1. [instance reset](#instance-reset)
+		1. [instance backward](#instance-backward)
+		1. [instance shuffle](#instance-shuffle)
+		1. [instance fullscreen](#instance-fullscreen)
+		1. [instance repeat](#instance-repeat)
+		1. [instance forward](#instance-backward)
 1. [Server Service](#server-service)
 	1. [Host](#host)
 
@@ -65,7 +74,7 @@ __Command__: `POST http://127.0.0.1:8080/api/control/stop`
 
 ### reset
 
-Restarts current title.
+Restarts current title on all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/reset`
 
@@ -145,6 +154,7 @@ Reconnects all player instances.
 
 __Command__: `POST http://127.0.0.1:8080/api/instances/reconnect`
 
+
 ### Special Instance Service
 
 Outputs all infos about all player instances as JSON.
@@ -168,6 +178,96 @@ __possible output__ (for `GET http://127.0.0.1:8080/api/instances/local_device`)
     }
 ]
 ```
+
+
+#### instance play
+
+Starts playing on a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/play`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance pause
+
+Pauses a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/pause`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance stop
+
+Stops playing on a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/stop`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance reset
+
+Restarts current title on a special player instance.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/reset`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance backward
+
+Plays previous title on a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/backward`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance shuffle
+
+Toggles shuffle on a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/shuffle`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance fullscreen
+
+Toggles full screen on a special player instances.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/fullscreen`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance repeat
+
+Toggles repeat on a special player instances
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/repeat`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+#### instance forward
+
+Plays next tile on a special player instances
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/<instanceName>/forward`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
 ***

@@ -30,6 +30,12 @@ To run this app like a native app you can add this app to you homescreen.
 This is possible tue Chrome or Safari.
 Just go to the webpage and press _Add to homescreen_ in your browser menu.
 
+It would look like this:
+
+<img width="33%" src="https://user-images.githubusercontent.com/19151014/32509530-d5839116-c3ed-11e7-918c-5af8c768d29a.png"/>
+<img width="33%" src="https://user-images.githubusercontent.com/19151014/32509531-d59cf8cc-c3ed-11e7-959b-13752de222a3.png"/>
+<img width="33%" src="https://user-images.githubusercontent.com/19151014/32509529-d5564f4e-c3ed-11e7-8ac8-3d553d31d1be.png"/>
+
 ## Stop Application
 
 1. Use Ctrl+C in the command window

@@ -162,11 +162,11 @@ __Command__: `GET http://127.0.0.1:8080/api/control/state`
 
 ### volume
 
-Shows the volume of the master
+Shows the volume of the master.
 
 __Command__: `POST GET://127.0.0.1:8080/api/control/volume`
 
-Sets the volume of the master
+Sets the volume of the master.
 
 __Command__: `POST http://127.0.0.1:8080/api/control/volume`
 
@@ -369,6 +369,9 @@ __Parameter__:
 Outputs the current state of the special player instance.
 
 __Command__: `GET http://127.0.0.1:8080/api/instances/single/<instanceName>/state`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
 
 
 ***

@@ -29,6 +29,8 @@ The commands are used to connect to the api running on the local system, change 
 		1. [instance fullscreen](#instance-fullscreen)
 		1. [instance repeat](#instance-repeat)
 		1. [instance forward](#instance-backward)
+		1. [instance state](#instance-state)
+		1. [instance volume](#instance-volume)
 1. [Server Service](#server-service)
 	1. [Host](#host)
 
@@ -354,6 +356,36 @@ __Parameter__:
 Plays next tile on a special player instances
 
 __Command__: `POST http://127.0.0.1:8080/api/instances/single/<instanceName>/forward`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+
+***
+
+
+### instance state
+
+Outputs the current state of the special player instance.
+
+__Command__: `GET http://127.0.0.1:8080/api/instances/single/<instanceName>/state`
+
+
+***
+
+
+### instance volume
+
+Shows the volume of a special player instance.
+
+__Command__: `POST GET://127.0.0.1:8080/api/instances/single/<instanceName>/volume`
+
+__Parameter__:
+* instanceName: Name of the instance as provided in [player.json](Config:-VLC)
+
+Sets the volume of a special player instance.
+
+__Command__: `POST http://127.0.0.1:8080/api/instances/single/<instanceName>/volume`
 
 __Parameter__:
 * instanceName: Name of the instance as provided in [player.json](Config:-VLC)

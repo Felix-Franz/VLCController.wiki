@@ -15,6 +15,8 @@ The commands are used to connect to the api running on the local system, change 
 	1. [fullscreen](#fullscreen)
 	1. [repeat](#repeat)
 	1. [forward](#backward)
+	1. [state](#state)
+	1. [volume](#volume)
 1. [Instances Service](#instances-service)
 	1. [reconnect](#reconnect)
 	1. [Single Instance Service](#single-instance-service)
@@ -141,6 +143,30 @@ __Command__: `POST http://127.0.0.1:8080/api/control/repeat`
 Plays next tile on all player instances
 
 __Command__: `POST http://127.0.0.1:8080/api/control/forward`
+
+
+***
+
+
+### state
+
+Outputs the current state of the master.
+
+__Command__: `GET http://127.0.0.1:8080/api/control/state`
+
+
+***
+
+
+### volume
+
+Shows the volume of the master
+
+__Command__: `POST GET://127.0.0.1:8080/api/control/volume`
+
+Sets the volume of the master
+
+__Command__: `POST http://127.0.0.1:8080/api/control/volume`
 
 
 ***

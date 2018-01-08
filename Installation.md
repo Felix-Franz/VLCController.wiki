@@ -1,5 +1,7 @@
 # Installation of release 2.x
 
+> Software is currently very buggy on Linux!
+
 ## Installation
 
 1. Install Java 8 or later
